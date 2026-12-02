@@ -1,15 +1,15 @@
 台灣即時資訊 每日訂閱者資料庫備份
 
-備份時間：2026/12/1 19:43:49
+備份時間：2026/12/3 02:10:20
 網站：https://jin358-cmd.github.io/weather/
 寄送對象：jin358@gmail.com
 訂閱筆數：0
-瀏覽／按讚：577 / 16
+瀏覽／按讚：581 / 16
 
 GitHub 連線檢查
 - data/subscribers.csv：成功（200） sha 401e277｜可讀取
 - data/subscribers.json：成功（200） sha 83cc7d4｜可讀取
-- data/subscribers.md：成功（200） sha c565016｜可讀取
+- data/subscribers.md：成功（200） sha 7d3ff89｜可讀取
 
 GitHub 備份檔
 - CSV：https://jin358-cmd.github.io/weather/data/subscribers.csv
@@ -25,7 +25,7 @@ GitHub 備份檔
 subscribers.md
 # 訂閱者累計名單
 
-- 更新時間（台北）：2026/12/01 19:43:49
+- 更新時間（台北）：2026/12/03 02:10:20
 - 累計筆數：0
 
 | 序號 | Email | 縣市 | 鄉鎮 | 主題 | 更新時間 |
